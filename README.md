@@ -85,4 +85,3 @@ The database connection uses read-only mode, and the application is designed to 
 
 ---
 
-**Developed as part of an AI/ML internship preparation project.**
